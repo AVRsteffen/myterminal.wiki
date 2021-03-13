@@ -1,6 +1,5 @@
-<p align="center">
-### **Character Set**
-</p>
+
+***
 
 The character set consists of 1024 characters. Each character is 16x20 pixels and has its own attributes such as 
 * character color
@@ -11,9 +10,12 @@ The character set consists of 1024 characters. Each character is 16x20 pixels an
 Control codes are used to change a character attribute. These are in the range from 0x00..0x1F. 
 For details go here:
 [Wiki/Character-Attributes](https://github.com/AVRsteffen/myterminal/wiki/Character-Attributes)
+
 ***
-Complete character set
-< align="center">
+
+## **<p align="center">Complete Character Set</p>**
+
+<p align="center">
 <img width="1024" src="https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/extended_videotex.png" alt="Complete Character Set">
 </p>
 
@@ -35,31 +37,38 @@ Control command
 ***
 
 ## **<p align="center"> PAGE 0 </p>**
-
-< align="center">
-![Page0](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_0A.jpg)
+<p align="center">
+<img widht="1024" src="https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_0A.jpg" alt="Page0">
 </p>
 
 ***
 
 
 ## **<p align="center"> PAGE 1 </p>**
-< align="center"> ![Page1](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_1A.jpg) </p>
+<p align="center">
+<img widht="1024" src="https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_1A.jpg" alt="Page1">
+</p>
 
 ***
 
 
 ## **<p align="center"> PAGE 2 </p>**
-< align="center"> ![Page2](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_2A.jpg) </p>
+<p align="center">!
+<img widht="1024" src="https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_2A.jpg" alt="Page2">
+</p>
 
 ***
 
 
 ## **<p align="center"> PAGE 3 </p>**
-< align="center"> ![Page3](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_3A.jpg) </p>
+<p align="center">
+<img widht="1024" src="https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_3A.jpg" alt="Page3">
+</p>
 
 ***
 
 
 ## **<p align="center"> PAGE 4 </p>**
-< align="center"> ![Page4](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_4A.jpg) </p>
+<p align="center">
+<img widht="1024" src="https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_4A.jpg" alt="Page4">
+</p>
