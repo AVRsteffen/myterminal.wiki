@@ -35,7 +35,10 @@ Control command
 ***
 
 ## **<p align="center"> PAGE 0 </p>**
-< align="center"> ![Page0](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_0A.jpg) </p>
+
+< align="center">
+![Page0](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_0A.jpg)
+</p>
 
 ***
 
