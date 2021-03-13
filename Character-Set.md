@@ -6,7 +6,9 @@ The character set consists of 1024 characters. Each character is 16x20 pixels an
 * underline
 * flashing, and a few more.
  
-Control codes are used to change a character attribute. These are in the range from 0x00..0x1F.
+Control codes are used to change a character attribute. These are in the range from 0x00..0x1F. 
+For details go here:
+[Wiki/Character-Attributes](https://github.com/AVRsteffen/myterminal/wiki/Character-Attributes)
 ***
 Complete character set
 ![Comlete character set](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/extended_videotex.png)
