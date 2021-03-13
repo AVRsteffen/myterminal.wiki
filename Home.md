@@ -4,3 +4,5 @@ Welcome to the myterminal wiki!
 
 **Composition**
 ![](https://github.com/AVRsteffen/myterminal/blob/master/doc/character_attributes.png)
+
+**Charter Set**
