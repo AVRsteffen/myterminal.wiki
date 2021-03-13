@@ -15,6 +15,8 @@ Complete character set
 
 In order to be able to address all characters, the character set is divided into several pages. The page to be used is called up by a control command.
 
+***
+
 The page to be used is stored in a register so that a control command for page selection does not have to be sent with every character. Only send the page selection control command if you want to change the page.
 
 Control command
@@ -25,26 +27,36 @@ Control command
 * Page4 -> UART send 0x17
 
 
-##**PAGE 0**
+***
+
+## **PAGE 0**
 
 ![Page0](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_0A.jpg)
 
+***
 
-##**PAGE 1**
+
+## **PAGE 1**
 
 ![Page1](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_1A.jpg)
 
+***
 
-##**PAGE 2**
+
+## **PAGE 2**
 
 ![Page2](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_2A.jpg)
 
+***
 
-##**PAGE 3**
+
+## **PAGE 3**
 
 ![Page3](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_3A.jpg)
 
+***
 
-##**PAGE 4**
+
+## **PAGE 4**
 
 ![Page4](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_4A.jpg)
