@@ -13,8 +13,9 @@ For details go here:
 [Wiki/Character-Attributes](https://github.com/AVRsteffen/myterminal/wiki/Character-Attributes)
 ***
 Complete character set
-![Comlete character set](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/extended_videotex.png)
-
+< align="center">
+<img width="1024" src="https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/extended_videotex.png" alt="Complete Character Set">
+</p>
 
 
 In order to be able to address all characters, the character set is divided into several pages. The page to be used is called up by a control command.
@@ -33,34 +34,29 @@ Control command
 
 ***
 
-## **PAGE 0**
-
-![Page0](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_0A.jpg)
-
-***
-
-
-## **PAGE 1**
-
-![Page1](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_1A.jpg)
+## **<p align="center"> PAGE 0 </p>**
+< align="center"> ![Page0](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_0A.jpg) </p>
 
 ***
 
 
-## **PAGE 2**
-
-![Page2](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_2A.jpg)
-
-***
-
-
-## **PAGE 3**
-
-![Page3](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_3A.jpg)
+## **<p align="center"> PAGE 1 </p>**
+< align="center"> ![Page1](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_1A.jpg) </p>
 
 ***
 
 
-## **PAGE 4**
+## **<p align="center"> PAGE 2 </p>**
+< align="center"> ![Page2](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_2A.jpg) </p>
 
-![Page4](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_4A.jpg)
+***
+
+
+## **<p align="center"> PAGE 3 </p>**
+< align="center"> ![Page3](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_3A.jpg) </p>
+
+***
+
+
+## **<p align="center"> PAGE 4 </p>**
+< align="center"> ![Page4](https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Page_4A.jpg) </p>
