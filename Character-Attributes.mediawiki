@@ -1,7 +1,7 @@
 ----
 
 Each character  has its own attributes. There is a list of control all character attributes below.
-
+== Colors ==
 '''Color Codes'''
 <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/tft_640x480/Wiki/Colors.png" alt="Color Codes">
 
@@ -14,13 +14,69 @@ Each character  has its own attributes. There is a list of control all character
 |-
 |Foreground
 |0x02
-|0x40 + Color
-|send 0x02, 0x4A
+|0x40 + Color [0..F]
+|send 0x02, 0x4B   -> results of yellow Forground Color
 |-
 |Background
 |0x02
-|0x50 + Color
-|send 0x02, 0x57
+|0x50 + Color [0..F]
+|send 0x02, 0x54   -> results of darkblue Background Color
 |-
 |}
 
+== Underline ==
+{|
+! style="text-align:left;"| Control Attribute
+! Control Code
+! Attribute/Parameter
+! Example to send with UART
+|-
+|Underline ON
+|0x05 + 0x55 ["U"]
+|NA
+|send 0x05, 0x55, "A"   -> result: following Letters with Underline -> <u>A</u>
+|-
+|Underline OFF
+|0x05 + 0x75 ["u"]
+|NA
+|send 0x02, 0x75, "B"   -> result: following Letters without Underline -> B
+|-
+|}
+
+== Blink ==
+{|
+! style="text-align:left;"| Control Attribute
+! Control Code
+! Attribute/Parameter
+! Example to send with UART
+|-
+|Blink ON
+|0x05 + 0x42 ["B"]
+|NA
+|send 0x05, 0x42   -> result: following Letters will blink
+|-
+|Blink OFF
+|0x05 + 0x62 ["b"]
+|NA
+|send 0x02, 0x62   -> result: following characters stop blink
+|-
+|}
+
+== Highlight ==
+{|
+! style="text-align:left;"| Control Attribute
+! Control Code
+! Attribute/Parameter
+! Example to send with UART
+|-
+|Highlight ON
+|0x05 + 0x48 ["H"]
+|NA
+|send 0x05, 0x48   -> result: following characters are highlighted
+|-
+|Highlight OFF
+|0x05 + 0x68 ["h"]
+|NA
+|send 0x02, 0x68   -> result: following characters are not longer highlighted
+|-
+|}
