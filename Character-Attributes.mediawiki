@@ -1,0 +1,42 @@
+----
+
+Each character  has its own attributes. There is a list of control all character attributes below.
+
+Color Codes (ANSI)
+{| style="text-align:left;"
+|-
+! style ="background: red; color: white;" | 0 
+! style ="background: blue; color: white;" | 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! A
+! B
+! C
+! D
+! E
+! F
+|-
+{|
+! style="text-align:left;"| Control Color
+! Control Code
+! Attribute/Parameter
+! Example to send with UART
+|-
+|Foreground
+|0x02
+|0x40 + Color
+|send 0x02, 0x4A
+|-
+|Background
+|0x02
+|0x50 + Color
+|send 0x02, 0x57
+|-
+|}
+
