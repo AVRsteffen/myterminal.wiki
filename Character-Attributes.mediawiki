@@ -30,16 +30,19 @@ Each character  has its own attributes. There is a list of control all character
 ! Control Code
 ! Attribute Parameter
 ! Example to send with UART
+! Illustration
 |-
 |Underline ON
 |0x05 + 0x55 ["U"]
 |NA
 |send 0x05, 0x55, "A"   -> result: following Letters with Underline -> <u>A</u>
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character_UL.png" alt="Character_UL">
 |-
 |Underline OFF
 |0x05 + 0x75 ["u"]
 |NA
-|send 0x02, 0x75, "B"   -> result: following Letters without Underline -> B
+|send 0x05, 0x75, "A"   -> result: following Letters without Underline -> A
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character.png" alt="Character">
 |-
 |}
 
@@ -49,16 +52,19 @@ Each character  has its own attributes. There is a list of control all character
 ! Control Code
 ! Attribute Parameter
 ! Example to send with UART
+! Illustration
 |-
 |Blink ON
 |0x05 + 0x42 ["B"]
 |NA
 |send 0x05, 0x42   -> result: following Letters will blink
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character_Flash.png" alt="Character_Flash">
 |-
 |Blink OFF
 |0x05 + 0x62 ["b"]
 |NA
-|send 0x02, 0x62   -> result: following characters stop blink
+|send 0x05, 0x62   -> result: following characters stop blink
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character.png" alt="Character">
 |-
 |}
 
@@ -68,16 +74,19 @@ Each character  has its own attributes. There is a list of control all character
 ! Control Code
 ! Attribute Parameter
 ! Example to send with UART
+! Illustration
 |-
 |Highlight ON
 |0x05 + 0x48 ["H"]
 |NA
 |send 0x05, 0x48   -> result: following characters are highlighted
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character_HL.png" alt="Character_HL"> <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character_Invert_HL.png" alt="Character_Invert_HL">
 |-
 |Highlight OFF
 |0x05 + 0x68 ["h"]
 |NA
-|send 0x02, 0x68   -> result: following characters are not longer highlighted
+|send 0x05, 0x68   -> result: following characters are not longer highlighted
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character.png" alt="Character"> <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character_Invert.png" alt="Character_Invert">
 |-
 |}
 
@@ -87,16 +96,19 @@ Each character  has its own attributes. There is a list of control all character
 ! Control Code
 ! Attribute Parameter
 ! Example to send with UART
+! Illustration
 |-
 |Reverse ON
 |0x05 + 0x52 ["R"]
 |NA
 |send 0x05, 0x52   -> result: following characters are shown inverted
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character_Invert.png" alt="Character_Invert">
 |-
 |Reverse OFF
 |0x05 + 0x72 ["r"]
 |NA
-|send 0x02, 0x72   -> result: following characters are not longer shown inverted
+|send 0x05, 0x72   -> result: following characters are not longer shown inverted
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character.png" alt="Character">
 |-
 |}
 
@@ -106,25 +118,30 @@ Each character  has its own attributes. There is a list of control all character
 ! Control Code
 ! Attribute Parameter
 ! Example to send with UART
+! Illustration
 |-
 |Normal Size
 |0x05 + 0x30 ["0"]
 |NA
-|send 0x02, 0x30   -> result: following characters size are 16x20 pixel
+|send 0x05, 0x30   -> result: following characters size are 16x20 pixel
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character.png" alt="Character">
 |-
 | Double Width
 |0x05 + 0x31 ["1"]
 |NA
 |send 0x05, 0x31   -> result: following characters size are 32x20 pixel
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character_DW.png" alt="Character_DW">
 |-
 |Double Hight
 |0x05 + 0x32 ["2"]
 |NA
-|send 0x02, 0x32   -> result: following characters size are 16x40 pixel
+|send 0x05, 0x32   -> result: following characters size are 16x40 pixel
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character_DH.png" alt="Character_DH">
 |-
 |Double Size
 |0x05 + 0x33 ["3"]
 |NA
-|send 0x02, 0x33   -> result: following characters size are 32x40 pixel
+|send 0x05, 0x33   -> result: following characters size are 32x40 pixel
+| <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Character_DS.png" alt="Character_DS">
 |-
 |}
