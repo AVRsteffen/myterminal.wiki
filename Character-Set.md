@@ -26,7 +26,7 @@ In order to be able to address all characters, the character set is divided into
 
 The page to be used is stored in a register so that a control command for page selection does not have to be sent with every character. Only send the page selection control command if you want to change the page.
 
-Control command
+## **Control command**
 * Page0 -> UART send **0x13**
 * Page1 -> UART send **0x14**
 * Page2 -> UART send **0x15**
