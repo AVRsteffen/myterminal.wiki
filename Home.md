@@ -3,6 +3,13 @@ Welcome to the myterminal wiki!
 <img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Display_Test_NEC_01.jpg" alt="Display">
 </p>
 
+MyTerminal is a serial terminal implemented on an Anlogic EG4S20BG256 FPGA. It works like a Text display controller with one embedded extended character Font. This font containss 1024 characters which are divided into 5 pages. In addition, there are 16 different 16x20 pixel patterns that can be linked with the logical AND, OR or XOR characters.
+Each character and pattern has its own attribute which can be set beforehand. One attribute of this is one of the 16 foreground and background colors.
+There is a blinking cursor that moves with the text coordinates. This can be made visible or invisible. There are control codes to call up functions or set attributes of the characters / patterns.
+
+Communication with the terminal takes place via CTS flow-controlled serial UART in 8N1 mode.
+
+
 **The 32bit register Cell of Attribute:**
 
 **Composition**
