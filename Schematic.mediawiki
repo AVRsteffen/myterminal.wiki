@@ -1,0 +1,4 @@
+== Wiring of UART and Display ==
+'''Caution note!'''  UART and display work with 3.3V. Do not exceed this value.
+
+<img width="1024"; src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Schematic2.png" alt="Schematic">
