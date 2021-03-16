@@ -24,7 +24,9 @@ Communication with the terminal takes place via CTS flow-controlled serial UART 
 > * [Character Page2](https://github.com/AVRsteffen/myterminal/wiki/Character-Set#-page-2-)
 > * [Character Page3](https://github.com/AVRsteffen/myterminal/wiki/Character-Set#-page-3-)
 > * [Character Page4](https://github.com/AVRsteffen/myterminal/wiki/Character-Set#-page-4-)
-
+3. **[Cursor](https://github.com/AVRsteffen/myterminal/wiki/Cursor)**
+4. **[Display Functions](https://github.com/AVRsteffen/myterminal/wiki/Display-Functions)**
+5. **[Text Position](https://github.com/AVRsteffen/myterminal/wiki/Text-Position)**
 
 ***
 
