@@ -1,4 +1,3 @@
-----
 
 Each character  has its own attributes. There is a list of control all character attributes below.
 == Colors ==
