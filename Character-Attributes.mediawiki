@@ -9,7 +9,7 @@ Each character  has its own attributes. There is a list of control all character
 {|
 ! style="text-align:left;"| Control Color
 ! Control Code
-! Attribute/Parameter
+! Attribute Parameter
 ! Example to send with UART
 |-
 |Foreground
@@ -28,7 +28,7 @@ Each character  has its own attributes. There is a list of control all character
 {|
 ! style="text-align:left;"| Control Attribute
 ! Control Code
-! Attribute/Parameter
+! Attribute Parameter
 ! Example to send with UART
 |-
 |Underline ON
@@ -47,7 +47,7 @@ Each character  has its own attributes. There is a list of control all character
 {|
 ! style="text-align:left;"| Control Attribute
 ! Control Code
-! Attribute/Parameter
+! Attribute Parameter
 ! Example to send with UART
 |-
 |Blink ON
@@ -66,7 +66,7 @@ Each character  has its own attributes. There is a list of control all character
 {|
 ! style="text-align:left;"| Control Attribute
 ! Control Code
-! Attribute/Parameter
+! Attribute Parameter
 ! Example to send with UART
 |-
 |Highlight ON
@@ -85,7 +85,7 @@ Each character  has its own attributes. There is a list of control all character
 {|
 ! style="text-align:left;"| Control Attribute
 ! Control Code
-! Attribute/Parameter
+! Attribute Parameter
 ! Example to send with UART
 |-
 |Reverse ON
@@ -104,7 +104,7 @@ Each character  has its own attributes. There is a list of control all character
 {|
 ! style="text-align:left;"| Control Attribute
 ! Control Code
-! Attribute/Parameter
+! Attribute Parameter
 ! Example to send with UART
 |-
 |Normal Size
