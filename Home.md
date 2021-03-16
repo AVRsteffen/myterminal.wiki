@@ -27,6 +27,7 @@ Communication with the terminal takes place via CTS flow-controlled serial UART 
 3. **[Cursor](https://github.com/AVRsteffen/myterminal/wiki/Cursor)**
 4. **[Display Functions](https://github.com/AVRsteffen/myterminal/wiki/Display-Functions)**
 5. **[Text Position](https://github.com/AVRsteffen/myterminal/wiki/Text-Position)**
+6. **[Schematic](https://github.com/AVRsteffen/myterminal/wiki/Schematic)**
 
 ***
 
