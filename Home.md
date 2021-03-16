@@ -9,6 +9,10 @@ There is a blinking cursor that moves with the text coordinates. This can be mad
 
 Communication with the terminal takes place via CTS flow-controlled serial UART in 8N1 mode.
 
+## **Branches**
+> * [master](https://github.com/AVRsteffen/myterminal/tree/master) for 1280x1024 **VGA** Monitors; **80 Colums x 51 Rows**
+> * [TFT_640x480_NEC](https://github.com/AVRsteffen/myterminal/tree/TFT_640x480_NEC) for **TFT** Displays with 640x480 RGB pixel; **40 Colums x 24 Rows**
+
 ***
 
 1. **[Character Attributes](https://github.com/AVRsteffen/myterminal/wiki/Character-Attributes)**
