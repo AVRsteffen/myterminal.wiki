@@ -45,7 +45,7 @@ The cursor is visible by default. Cursor flashes at its position and determines 
 |-
 |}
 <img width="1024" src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Cursor_movement.png" alt="Cursor_Movement">
-== Direct adressing ==
+== Direct addressing ==
 To address directly you have to use the control code 0x04, followed by the Column (x) position and then the Row (y) position value.
 
 The address (position) value is made up as follows:  '''0x30 + Value''' of Column or Row
