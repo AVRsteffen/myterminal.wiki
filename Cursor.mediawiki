@@ -1,9 +1,78 @@
-<img width="1024" src="https://github.com/AVRsteffen/myterminal/blob/8652e475a4f7aaeb570a5964d3791e632bddfe4b/Wiki/website-construction-graphic-4.jpg" alt="under Construction">
-
 The cursor is visible by default. Cursor flashes at its position and determines where to write next.
-You can also switch the cursor invisibly.
-The cursor can be moved in all four directions using a single control code. But it can also be addressed directly.
+::You can also switch the cursor invisibly.
+::The cursor can be moved in all four directions using a single control code. But it can also be addressed directly.
 
 == Visibility ==
-
+{|
+! style="text-align:left;"| Control Name
+! Control Code
+! Example to send with UART
+|-
+|Cursor Visible
+|0x06 + 0x43 ["C"]
+|send 0x06, 0x43    -> result: Cursor is visible
+|-
+|Cursor Emphasize
+|0x06 + 0x56 ["V"]
+|send 0x06, 0x56    -> result: 
+|-
+|Cursor Hidden
+|0x06 + 0x63 ["c"]
+|send 0x06, 0x63    -> result: Cursor is hidden
+|-
+|}
 == Movement ==
+{|
+! style="text-align:left;"| Control Name
+! Control Code
+! Example to send with UART
+|-
+|Cursor UP
+|0x0E
+|send 0x0E    -> result: Cursor position will move one step up
+|-
+|Cursor DOWN
+|0x0F
+|send 0x0F    -> result: Cursor position will move one step down
+|-
+|Cursor LEFT
+|0x10
+|send 0x10    -> result: Cursor position will move one step left
+|-
+|Cursor RIGHT
+|0x11
+|send 0x11    -> result: Cursor position will move one step right
+|-
+|}
+<img width="1024" src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Cursor_movement.png" alt="Cursor_Movement">
+== Direct adressing ==
+To address directly you have to use the control code 0x04, followed by the Column (x) position and then the Row (y) position value.
+
+The address (position) value is made up as follows:  '''0x30 + Value''' of Column or Row
+
+:::'''Columns (x): 640pix / 16pix (CharWidth) = 40 columns'''
+:::''' Row (y): 480pix / 20pix (CharHight) = 24 rows'''
+We start by Zero so you have to decrement by 1.
+:::'''Columns of Display (x): 40 - 1 = 39'''
+:::''' Rows of Display (y): 24 -1 = 23'''
+<img width="1024" src="https://github.com/AVRsteffen/myterminal/blob/TFT_640x480_NEC/Wiki/Screen_640x480_pos.png" alt="Cursor_Position">
+------
+'''For example:'''
+Set Cursor to address x=12 y=22
+::: Value(X) = 0x30 + 0x0C = 0x3C
+::::: or Value(X) = 48 + 12 = 60
+::: Value(Y) = 0x30 + 0x16 = 0x46
+::::: or Value(Y) = 48 + 22 = 70
+------
+{|
+! style="text-align:left;"| Control Name
+! Control Code
+! Parameter
+! Example to send with UART
+|-
+|Set Cursor Address
+|0x04
+|Value(X), Value(Y)
+|send 0x04, 0x3C, 0x46    -> result: Set Cursor Address to Column(X)=12  Row(Y)=22
+|-
+|}
