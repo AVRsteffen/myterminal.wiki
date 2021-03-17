@@ -1,1 +1,9 @@
 <img width="1024" src="https://github.com/AVRsteffen/myterminal/blob/8652e475a4f7aaeb570a5964d3791e632bddfe4b/Wiki/website-construction-graphic-4.jpg" alt="under Construction">
+
+The cursor is visible by default. Cursor flashes at its position and determines where to write next.
+You can also switch the cursor invisibly.
+The cursor can be moved in all four directions using a single control code. But it can also be addressed directly.
+
+== Visibility ==
+
+== Movement ==
